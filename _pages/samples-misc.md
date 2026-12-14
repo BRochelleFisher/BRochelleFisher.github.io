@@ -3,7 +3,7 @@ layout: page
 title: Misc Samples
 permalink: /samples/misc/
 description: Miscellaneous Writing Samples
-nav: true
+nav: false
 nav_order: 6
 ---
 

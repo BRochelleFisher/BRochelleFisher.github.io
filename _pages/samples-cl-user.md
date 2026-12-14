@@ -3,7 +3,7 @@ layout: page
 title: CL Project - User Docs
 permalink: /samples/cl-user/
 description: Controlled Language Project - User Documentation
-nav: true
+nav: false
 nav_order: 4
 toc:
   sidebar: left
