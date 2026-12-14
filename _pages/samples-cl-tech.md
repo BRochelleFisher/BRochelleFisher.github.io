@@ -3,7 +3,8 @@ layout: page
 title: CL Project - Tech Docs
 permalink: /samples/cl-tech/
 description: Controlled Language Project - Technical Documentation
-nav: false
+nav: true
+nav_order: 3
 toc:
   sidebar: left
 ---
