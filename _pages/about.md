@@ -28,7 +28,7 @@ Rochelle has more than twenty years of technical writing experience, including A
 
 As a manager, Rochelle believes the main objective of a manager is to help her employees improve, to better serve and deliver. She explains this in detail in her book, _Alchemy of Tomes: Managing Technical Writers and Documentation Projects_.
 
-Rochelle has fifteen years of management experience for multiple products, projects, and user personas. She has proven her ability to quickly learn complex technical subject matter and to effectively collaborate with various teams to set documentation requirements and roadmaps.
+Rochelle has 15+ years of management experience for multiple products, projects, and user personas. She has proven her ability to quickly learn complex technical subject matter and to effectively collaborate with various teams to set documentation requirements and roadmaps.
 
 ## Trainer
 
@@ -48,7 +48,7 @@ Rochelle is passionate about clear, concise writing, leading to customer success
 ### How I Bring My Strengths to Drive Organizational Success
 
 **Strategic Knowledge Leadership**  
-I transform complex technical information into strategic assets that drive business results. With 20+ years managing global documentation teams, I've reduced support resolution time by 20%, cut documentation update cycles by 150%, and delivered 100% product coverage across all platforms. I build AI-ready knowledge ecosystems using advanced CCMS technologies, automation, and data analytics to ensure information accessibility and organizational efficiency.
+I transform complex technical information into strategic assets that drive business results. With 15+ years managing global documentation teams, I've reduced support resolution time by 20%, cut documentation update cycles by days, and delivered 100% product coverage across all platforms. I build AI-ready knowledge ecosystems using advanced CCMS technologies, automation, and data analytics to ensure information accessibility and organizational efficiency.
 
 **Team Development & Mentorship**  
 I elevate teams through coaching, mentorship, and creating cultures of excellence. As the manager of 12 global technical writers and author of "Alchemy of Tomes: Managing Technical Writers and Documentation Projects," I develop high-performing professionals who deliver exceptional work. I've coached UX teams on communication clarity, instructed Support teams on cultural competency, and trained the next generation of technical writers through formal courses.
